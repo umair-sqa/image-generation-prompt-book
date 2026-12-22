@@ -13,6 +13,7 @@ This repository is designed to be a **working prompt library**, not just a colle
 - Negative constraints and preservation instructions.
 - Iteration, evaluation, and prompt debugging.
 - Reusable templates and a growing example library.
+- Research sources and further reading in [sources.md](sources.md).
 
 ## Repository structure
 
@@ -20,6 +21,7 @@ This repository is designed to be a **working prompt library**, not just a colle
 .
 ├── README.md
 ├── lessons.md
+├── sources.md
 ├── 00-foundations/
 │   ├── prompt-anatomy.md
 │   ├── workflow-and-iteration.md
